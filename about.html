@@ -1,0 +1,137 @@
+<!doctype html>
+<html lang="ru">
+  <head>
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <title>О школе — Lyceum School</title>
+    <meta name="description" content="Информация о Lyceum School: история, миссия, достижения и образовательные программы.">
+    <link rel="stylesheet" href="assets/css/styles.css">
+  </head>
+  <body>
+    <div class="bg-decor" aria-hidden="true">
+      <span class="blob one"></span>
+      <span class="blob two"></span>
+      <span class="blob three"></span>
+      <span class="blob four"></span>
+      <span class="blob five"></span>
+      <span class="blob six"></span>
+      <span class="blob seven"></span>
+      <span class="blob eight"></span>
+    </div>
+    <header class="site-header" role="banner">
+      <div class="container nav">
+        <a class="brand" href="index.html">
+          <img class="brand-badge-img" src="assets/img/157-badge.svg" alt="157">
+          <span>Lyceum School</span>
+        </a>
+        <nav aria-label="Основная навигация">
+          <button class="menu-toggle" aria-expanded="false" aria-controls="nav-links" data-menu-toggle>
+            Меню
+          </button>
+          <div id="nav-links" class="nav-links" data-nav-links>
+            <a href="index.html">Главная</a>
+            <a href="about.html" aria-current="page">О школе</a>
+            <a href="news.html">Новости</a>
+            <a href="schedule.html">Расписание</a>
+            <a href="teachers.html">Учителя</a>
+            <a href="admission.html">Поступление</a>
+            <a href="contacts.html">Контакты</a>
+          </div>
+        </nav>
+      </div>
+    </header>
+
+    <main>
+      <section class="hero">
+        <div class="container hero-inner">
+          <div class="reveal">
+            <span class="pill">О нашей школе</span>
+            <h1><span class="text-gradient">Lyceum School</span> — образование будущего</h1>
+            <p>Мы создаём образовательную среду, где каждый ученик может раскрыть свой потенциал и достичь выдающихся результатов.</p>
+          </div>
+          <div class="reveal">
+            <img src="https://images.unsplash.com/photo-1523050854058-8df90110c9f1?q=80&w=1200&auto=format&fit=crop" alt="Современные классы школы">
+          </div>
+        </div>
+      </section>
+
+      <section>
+        <div class="container">
+          <h2 class="section-title accent-underline">Наша история</h2>
+          <div class="cards">
+            <div class="card reveal">
+              <h3>1998</h3>
+              <p>Основание школы. Первые 50 учеников начали обучение в нашем лицее.</p>
+            </div>
+            <div class="card reveal">
+              <h3>2005</h3>
+              <p>Открытие профильных классов с углублённым изучением точных наук.</p>
+            </div>
+            <div class="card reveal">
+              <h3>2015</h3>
+              <p>Модернизация инфраструктуры и внедрение цифровых технологий.</p>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <section>
+        <div class="container">
+          <h2 class="section-title accent-underline">Наши достижения</h2>
+          <div class="stats">
+            <div class="stat reveal">
+              <div class="num">95%</div>
+              <div class="label">Поступают в вузы</div>
+            </div>
+            <div class="stat reveal">
+              <div class="num">15</div>
+              <div class="label">Победителей олимпиад</div>
+            </div>
+            <div class="stat reveal">
+              <div class="num">4.8</div>
+              <div class="label">Средний балл ЕГЭ</div>
+            </div>
+            <div class="stat reveal">
+              <div class="num">25</div>
+              <div class="label">Лет опыта</div>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <section>
+        <div class="container">
+          <h2 class="section-title accent-underline">Образовательные программы</h2>
+          <div class="cards">
+            <div class="card reveal">
+              <div class="icon-circle">🔬</div>
+              <h3>Физико-математический профиль</h3>
+              <p>Углублённое изучение математики, физики и информатики. Подготовка к техническим вузам.</p>
+            </div>
+            <div class="card reveal">
+              <div class="icon-circle">📚</div>
+              <h3>Гуманитарный профиль</h3>
+              <p>Изучение литературы, истории, обществознания. Подготовка к гуманитарным специальностям.</p>
+            </div>
+            <div class="card reveal">
+              <div class="icon-circle">🌍</div>
+              <h3>Лингвистический профиль</h3>
+              <p>Углублённое изучение иностранных языков. Международные программы обмена.</p>
+            </div>
+          </div>
+        </div>
+      </section>
+    </main>
+
+    <footer class="site-footer">
+      <div class="container">
+        <div>© <span id="year"></span> Lyceum School. Все права защищены.</div>
+      </div>
+    </footer>
+
+    <script src="assets/js/main.js"></script>
+    <script>
+      document.getElementById('year').textContent = new Date().getFullYear();
+    </script>
+  </body>
+</html>

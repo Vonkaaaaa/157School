@@ -1,0 +1,143 @@
+<!doctype html>
+<html lang="ru">
+  <head>
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <title>Новости — Lyceum School</title>
+    <meta name="description" content="Актуальные новости и события Lyceum School: достижения учеников, мероприятия, объявления.">
+    <link rel="stylesheet" href="assets/css/styles.css">
+  </head>
+  <body>
+    <div class="bg-decor" aria-hidden="true">
+      <span class="blob one"></span>
+      <span class="blob two"></span>
+      <span class="blob three"></span>
+      <span class="blob four"></span>
+      <span class="blob five"></span>
+      <span class="blob six"></span>
+      <span class="blob seven"></span>
+      <span class="blob eight"></span>
+    </div>
+    <header class="site-header" role="banner">
+      <div class="container nav">
+        <a class="brand" href="index.html">
+          <img class="brand-badge-img" src="assets/img/157-badge.svg" alt="157">
+          <span>Lyceum School</span>
+        </a>
+        <nav aria-label="Основная навигация">
+          <button class="menu-toggle" aria-expanded="false" aria-controls="nav-links" data-menu-toggle>
+            Меню
+          </button>
+          <div id="nav-links" class="nav-links" data-nav-links>
+            <a href="index.html">Главная</a>
+            <a href="about.html">О школе</a>
+            <a href="news.html" aria-current="page">Новости</a>
+            <a href="schedule.html">Расписание</a>
+            <a href="teachers.html">Учителя</a>
+            <a href="admission.html">Поступление</a>
+            <a href="contacts.html">Контакты</a>
+          </div>
+        </nav>
+      </div>
+    </header>
+
+    <main>
+      <section class="hero">
+        <div class="container hero-inner">
+          <div class="reveal">
+            <span class="pill">Актуальные новости</span>
+            <h1><span class="text-gradient">Новости</span> и события</h1>
+            <p>Следите за последними событиями в жизни нашей школы, достижениями учеников и важными объявлениями.</p>
+          </div>
+          <div class="reveal">
+            <img src="https://images.unsplash.com/photo-1503676260728-1c00da094a0b?q=80&w=1200&auto=format&fit=crop" alt="Школьные мероприятия">
+          </div>
+        </div>
+      </section>
+
+      <section>
+        <div class="container">
+          <h2 class="section-title accent-underline">Последние новости</h2>
+          <div class="cards">
+            <div class="card reveal">
+              <div class="pill">15 декабря 2024</div>
+              <h3>Победа на региональной олимпиаде</h3>
+              <p>Ученики 11 класса заняли первое место в региональной олимпиаде по математике. Поздравляем победителей!</p>
+              <p><a href="#" class="btn">Читать далее</a></p>
+            </div>
+            <div class="card reveal">
+              <div class="pill">12 декабря 2024</div>
+              <h3>Новое оборудование в лабораториях</h3>
+              <p>В школу поступило современное оборудование для физических и химических лабораторий. Теперь эксперименты стали ещё интереснее!</p>
+              <p><a href="#" class="btn">Читать далее</a></p>
+            </div>
+            <div class="card reveal">
+              <div class="pill">8 декабря 2024</div>
+              <h3>Встреча с выпускниками</h3>
+              <p>Состоялась традиционная встреча с выпускниками прошлых лет. Они поделились опытом поступления в вузы и карьерными достижениями.</p>
+              <p><a href="#" class="btn">Читать далее</a></p>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <section>
+        <div class="container">
+          <h2 class="section-title accent-underline">Предстоящие события</h2>
+          <div class="cards">
+            <div class="card reveal">
+              <div class="pill">20 декабря 2024</div>
+              <h3>Новогодний концерт</h3>
+              <p>Традиционный новогодний концерт с участием учеников всех классов. Начало в 18:00 в актовом зале.</p>
+            </div>
+            <div class="card reveal">
+              <div class="pill">25 декабря 2024</div>
+              <h3>Начало зимних каникул</h3>
+              <p>Зимние каникулы продлятся с 25 декабря по 8 января. Желаем всем хорошего отдыха!</p>
+            </div>
+            <div class="card reveal">
+              <div class="pill">15 января 2025</div>
+              <h3>День открытых дверей</h3>
+              <p>Приглашаем родителей будущих первоклассников на день открытых дверей. Знакомство со школой и учителями.</p>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <section>
+        <div class="container">
+          <h2 class="section-title accent-underline">Достижения учеников</h2>
+          <div class="stats">
+            <div class="stat reveal">
+              <div class="num">3</div>
+              <div class="label">Победителя Всероссийской олимпиады</div>
+            </div>
+            <div class="stat reveal">
+              <div class="num">12</div>
+              <div class="label">Призёров региональных конкурсов</div>
+            </div>
+            <div class="stat reveal">
+              <div class="num">8</div>
+              <div class="label">Публикаций в научных журналах</div>
+            </div>
+            <div class="stat reveal">
+              <div class="num">25</div>
+              <div class="label">Участников международных программ</div>
+            </div>
+          </div>
+        </div>
+      </section>
+    </main>
+
+    <footer class="site-footer">
+      <div class="container">
+        <div>© <span id="year"></span> Lyceum School. Все права защищены.</div>
+      </div>
+    </footer>
+
+    <script src="assets/js/main.js"></script>
+    <script>
+      document.getElementById('year').textContent = new Date().getFullYear();
+    </script>
+  </body>
+</html>

@@ -1,0 +1,122 @@
+<!doctype html>
+<html lang="Ukrainian">
+  <head>
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <title>Школа №1 — Главная</title>
+    <meta name="description" content="Официальный сайт школы: новости, расписание, учителя, поступление и контакты.">
+    <link rel="stylesheet" href="assets/css/styles.css">
+  </head>
+  <body>
+    <div class="bg-decor" aria-hidden="true">
+      <span class="blob one"></span>
+      <span class="blob two"></span>
+      <span class="blob three"></span>
+      <span class="blob four"></span>
+      <span class="blob five"></span>
+      <span class="blob six"></span>
+      <span class="blob seven"></span>
+      <span class="blob eight"></span>
+    </div>
+    <header class="site-header" role="banner">
+      <div class="container nav">
+        <a class="brand" href="index.html">
+          <img class="brand-badge-img" src="assets/img/157-badge.svg" alt="157">
+          <span>Lyceum School</span>
+        </a>
+        <nav aria-label="Основная навигация">
+          <button class="menu-toggle" aria-expanded="false" aria-controls="nav-links" data-menu-toggle>
+            Меню
+          </button>
+          <div id="nav-links" class="nav-links" data-nav-links>
+            <a href="index.html" aria-current="page">Главная</a>
+            <a href="about.html">О школе</a>
+            <a href="news.html">Новости</a>
+            <a href="schedule.html">Расписание</a>
+            <a href="teachers.html">Учителя</a>
+            <a href="admission.html">Поступление</a>
+            <a href="contacts.html">Контакты</a>
+            <a href="admin.html" class="admin-link">Админ</a>
+          </div>
+        </nav>
+      </div>
+    </header>
+
+    <main>
+      <section class="hero">
+        <div class="container hero-inner">
+          <div class="reveal watermark">
+            <span class="pill">Официальный сайт</span>
+            <h1><span class="text-gradient">Добро пожаловать</span> в Lyceum School</h1>
+            <p>Здесь вы найдёте актуальные новости, расписание занятий, информацию об учителях и правила поступления.</p>
+            <p>
+              <a class="cta" href="news.html">Смотреть новости</a>
+            </p>
+          </div>
+          <div class="reveal">
+            <!-- Логотип убран по запросу -->
+          </div>
+        </div>
+      </section>
+
+      <section>
+        <div class="container">
+          <h2 class="section-title accent-underline">Быстрые ссылки</h2>
+          <p class="muted">Популярные разделы сайта</p>
+          <div class="cards">
+            <div class="card reveal">
+              <div class="icon-circle">📅</div>
+              <h3>Расписание</h3>
+              <p>Актуальное расписание уроков и звонков.</p>
+              <p><a href="schedule.html">Посмотреть</a></p>
+            </div>
+            <div class="card reveal">
+              <div class="icon-circle">🎓</div>
+              <h3>Поступление</h3>
+              <p>Правила приёма, документы и сроки.</p>
+              <p><a href="admission.html">Узнать подробнее</a></p>
+            </div>
+            <div class="card reveal">
+              <div class="icon-circle">☎️</div>
+              <h3>Контакты</h3>
+              <p>Адрес, телефон и форма обратной связи.</p>
+              <p><a href="contacts.html">Связаться</a></p>
+            </div>
+          </div>
+          <div class="divider"></div>
+          <div class="stats">
+            <div class="stat reveal">
+              <div class="num">1200+</div>
+              <div class="label">Учеников</div>
+            </div>
+            <div class="stat reveal">
+              <div class="num">85</div>
+              <div class="label">Учителей</div>
+            </div>
+            <div class="stat reveal">
+              <div class="num">25</div>
+              <div class="label">Кабинетов</div>
+            </div>
+            <div class="stat reveal">
+              <div class="num">1998</div>
+              <div class="label">Год основания</div>
+            </div>
+          </div>
+        </div>
+      </section>
+    </main>
+
+    <footer class="site-footer">
+      <div class="container">
+        <div>© <span id="year"></span> Lyceum School. Все права защищены.</div>
+      </div>
+    </footer>
+
+    <script src="assets/js/main.js"></script>
+    <script>
+      document.getElementById('year').textContent = new Date().getFullYear();
+    </script>
+  </body>
+  </html>
+
+
